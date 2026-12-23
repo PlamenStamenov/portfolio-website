@@ -1,4 +1,4 @@
-import { FiDownload, FiGithub, FiLinkedin, FiMail } from 'react-icons/fi';
+import { FiDownload, FiGithub, FiLinkedin, FiMail, FiPhone } from 'react-icons/fi';
 import ContactForm from './components/ContactForm';
 import { clientSites, contact, education, experience, projects, skills } from './content';
 
@@ -22,8 +22,8 @@ export default function App() {
                 <div className="intro">
                     <h1>Plamen Stamenov</h1>
                     <p className="lead">
-                        Front-end developer in Sofia. I build clear, dependable websites with React, and spent more than
-                        four years on web content and front-end work at DraftKings.
+                        Front-end developer in Sofia. I build clear, dependable websites with React, and have almost five
+                        years of experience in the online betting industry, at DraftKings.
                     </p>
                     <div className="links">
                         <a className="button" href={contact.cv} download>
@@ -123,6 +123,15 @@ export default function App() {
                         <a href={`mailto:${contact.email}`}>
                             <FiMail aria-hidden="true" /> {contact.email}
                         </a>
+                        <br />
+                        <a href={`tel:${contact.phone.replaceAll(' ', '')}`}>
+                            <FiPhone aria-hidden="true" /> {contact.phone}
+                        </a>
+                        <p className="about">
+                            {contact.location}
+                            <br />
+                            Born {contact.birthday}
+                        </p>
                     </div>
                     <ContactForm />
                 </section>

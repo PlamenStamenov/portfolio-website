@@ -3,6 +3,9 @@ const github = 'https://github.com/PlamenStamenov';
 
 export const contact = {
     email: 'plamen.stamenov.89@gmail.com',
+    phone: '+359 883 361 570',
+    birthday: '18 June 1989',
+    location: 'Sofia, Bulgaria',
     linkedin: 'https://www.linkedin.com/in/plamen-stamenov-256b71150/',
     github,
     cv: './assets/Plamen_Stamenov_CV.docx',
@@ -48,7 +51,7 @@ export const experience = [
         points: ['Built websites from a technical brief', 'Maintained and updated them, including search optimisation'],
     },
     {
-        dates: 'From Aug 2016',
+        dates: 'Aug 2016 to Oct 2018',
         role: 'Web administrator',
         company: 'Modo Ltd',
         points: ['Designed and built websites', 'Designed logos and icons'],
@@ -65,5 +68,6 @@ export const education = [
     { dates: '2023', name: 'React JS', place: 'SoftUni' },
     { dates: '2023', name: 'HTML and CSS', place: 'SoftUni' },
     { dates: '2015', name: 'JavaScript', place: 'IT Talents Academy' },
+    { dates: '2011 to 2012', name: 'Fundamentals of C#', place: 'Telerik Academy' },
     { dates: '2010 to 2014', name: 'Computer technologies in engineering', place: 'University of Mining and Geology, Sofia' },
 ];
